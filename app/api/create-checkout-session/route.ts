@@ -1,10 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
-  apiVersion: "2026-05-27.dahlia",
-});
-
 type CartItem = {
   productId: string;
   gameName: string;
@@ -16,6 +12,9 @@ type CartItem = {
 };
 
 export async function POST(req: NextRequest) {
+  const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
+    apiVersion: "2026-05-27.dahlia",
+  });
   const { items, userId } = await req.json() as { items: CartItem[]; userId?: string };
 
   if (!items || items.length === 0) {
