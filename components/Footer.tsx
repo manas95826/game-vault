@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
         <div>
           <div className="flex items-center gap-2 font-bold text-xl mb-3">
-            <Zap className="w-5 h-5 text-green-400" />
+            <Zap className="w-5 h-5 text-amber-400" />
             <span className="text-white">GameVault</span>
           </div>
           <p className="text-gray-500 text-sm leading-relaxed">
@@ -18,9 +18,7 @@ export default function Footer() {
         <div>
           <h4 className="text-white font-semibold mb-4">Games</h4>
           <div className="flex flex-col gap-2 text-sm text-gray-500">
-            <Link href="/games/bgmi" className="hover:text-green-400 transition-colors">BGMI / PUBG Mobile</Link>
-            <Link href="/games/freefire" className="hover:text-green-400 transition-colors">Free Fire</Link>
-            <Link href="/games/coc" className="hover:text-green-400 transition-colors">Clash of Clans</Link>
+            <Link href="/games/coc" className="hover:text-amber-400 transition-colors">Clash of Clans</Link>
           </div>
         </div>
 
